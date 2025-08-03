@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LNTP 3.5 - Teste de Relacionamento</title>
+    <meta name="description" content="Avalie seu relacionamento emocional com nosso questionário especializado">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Tela Inicial -->
+        <div id="intro" class="screen">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1>LNTP 3.5</h1>
+                <p class="subtitle">Uma leitura emocional</p>
+                <p class="subtitle">entre dois mundos</p>
+            </div>
+            <button id="start-btn" class="btn-primary">
+                <i class="fas fa-play"></i> Iniciar Questionário
+            </button>
+            <p class="info-text"> De Leandro para Polyana</p>
+        </div>
+
+        <!-- Questionário -->
+        <div id="quiz" class="screen hidden">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress"></div>
+            </div>
+            
+            <div class="question-card">
+                <div class="question-counter">
+                    Pergunta <span id="current-question">1</span> de <span id="total-questions">25</span>
+                </div>
+                <h2 id="question-text"></h2>
+                <div class="slider-container">
+                    <input type="range" id="response" min="0" max="10" value="5">
+                    <div class="slider-labels">
+                        <span>Não</span>
+                        <span id="current-value">5</span>
+                        <span>Sim</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="navigation-buttons">
+                <button id="back-btn" class="btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Voltar
+                </button>
+                <button id="next-btn" class="btn-primary">
+                    Próxima <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Resultados -->
+        <div id="results" class="screen hidden">
+            <div class="results-header">
+                <div class="results-icon">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+                <h2>Seu Resultado</h2>
+                <p class="results-subtitle">Análise emocional do seu relacionamento</p>
+            </div>
+            
+            <div id="feedback-container" class="feedback-grid"></div>
+            
+            <div class="results-actions">
+                <button id="restart-btn" class="btn-primary">
+                    <i class="fas fa-redo"></i> Refazer Teste
+                </button>
+               
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
